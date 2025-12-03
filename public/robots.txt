@@ -1,0 +1,7 @@
+# Robots.txt for Bullseye Marketing
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://bullseyemarketing.com/sitemap.xml
+
